@@ -51,5 +51,6 @@ if success will return status code `200` and response body like
       "created_at": "2017-03-10T07:55:25.341447Z",
       "updated_at": "2017-03-10T07:55:25.341447Z"
     }
+]
 }
 ```
