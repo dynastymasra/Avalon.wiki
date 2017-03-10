@@ -12,7 +12,7 @@ For create new order in avalon must send header like this below
 Content-Type: application/json
 ```
 
-###Create New Channel
+###Create New Order
 
 Example request **Body** for create new order
 
