@@ -1,4 +1,4 @@
-#Update Channel
+#Update Order
 
 This is sample endpoint for update order data in **Avalon**
 
