@@ -3,3 +3,4 @@
   - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Ping#endpoint-and-header)
 + [Create Service](https://github.com/dynastymasra/Avalon/wiki/Create#create-order)
   - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Create#endpoint-and-header)
+  - [Create New Order](https://github.com/dynastymasra/Avalon/wiki/Create#endpoint-and-header)
