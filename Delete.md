@@ -16,4 +16,5 @@ For request this enpoint must include header
 
 ```json
 Content-Type: application/json
+X-Consumer-ID: <shop_id>
 ```
