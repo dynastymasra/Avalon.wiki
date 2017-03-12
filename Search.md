@@ -4,7 +4,7 @@ This example for search order in avalon by order status.
 
 ##Endpoint and Header
 
-Get order endpoint for requested **GET** `/v1/orders/search/{order_status}` if success return status code `200`
+Get order endpoint for requested **GET** `/v1/search?query={query}` if success return status code `200`
 
 
 For get order in avalon must send header like this below
