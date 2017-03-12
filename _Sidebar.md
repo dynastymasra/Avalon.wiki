@@ -4,3 +4,16 @@
 + [Create Service](https://github.com/dynastymasra/Avalon/wiki/Create#create-order)
   - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Create#endpoint-and-header)
   - [Create New Order](https://github.com/dynastymasra/Avalon/wiki/Create#endpoint-and-header)
++ [Get Service](https://github.com/dynastymasra/Avalon/wiki/Get#get-order)
+  - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Get#endpoint-and-header)
+  - [Get Order](https://github.com/dynastymasra/Avalon/wiki/Get#get-order-1)
++ [Update Service](https://github.com/dynastymasra/Avalon/wiki/Update#update-order)
+  - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Update#endpint-and-header)
+  - [Update Order](https://github.com/dynastymasra/Avalon/wiki/Update#update-order-1)
++ [Delete Service](https://github.com/dynastymasra/Avalon/wiki/Delete#delete-order)
+  - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Delete#endpoint-and-header)
++ [Search Service](https://github.com/dynastymasra/Avalon/wiki/Search#searh-order)
+  - [Endpoint and Header](https://github.com/dynastymasra/Avalon/wiki/Search#endpoint-and-header)
+  - [Search Order](https://github.com/dynastymasra/Avalon/wiki/Search#search-order)
+
+
